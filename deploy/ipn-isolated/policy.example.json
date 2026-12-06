@@ -1,0 +1,16 @@
+{
+  "Version": 1,
+  "ExpectedSid": "",
+  "CommercialOwnerSid": "",
+  "CommercialRoot": "",
+  "CoverageConfirmedByOwner": false,
+  "OutboundRuleName": "JVSupply-IPN-Staging-Account-Outbound-Deny",
+  "ProtectedPaths": [
+    {"Tag": "project", "Path": "", "Directory": true},
+    {"Tag": "env", "Path": "", "Directory": false},
+    {"Tag": "database", "Path": "", "Directory": false},
+    {"Tag": "data", "Path": "", "Directory": true},
+    {"Tag": "backups", "Path": "", "Directory": true},
+    {"Tag": "inventory", "Path": "", "Directory": true}
+  ]
+}

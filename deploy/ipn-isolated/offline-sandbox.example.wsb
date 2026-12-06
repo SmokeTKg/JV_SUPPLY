@@ -1,0 +1,10 @@
+<Configuration>
+  <Networking>Disable</Networking>
+  <ClipboardRedirection>Disable</ClipboardRedirection>
+  <AudioInput>Disable</AudioInput>
+  <VideoInput>Disable</VideoInput>
+  <PrinterRedirection>Disable</PrinterRedirection>
+  <vGPU>Disable</vGPU>
+  <ProtectedClient>Enable</ProtectedClient>
+  <MemoryInMB>2048</MemoryInMB>
+</Configuration>

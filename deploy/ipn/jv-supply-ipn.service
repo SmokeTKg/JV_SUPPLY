@@ -1,0 +1,44 @@
+[Unit]
+Description=JV Supply NOWPayments IPN receiver (staging, no finance)
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=300
+StartLimitBurst=5
+
+[Service]
+Type=simple
+User=jv-ipn
+Group=jv-ipn
+WorkingDirectory=/opt/jv-supply
+EnvironmentFile=/etc/jv-supply/ipn.env
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/jv-supply/.venv/bin/python -m uvicorn jv_supply.ipn_server:create_app --factory --host 127.0.0.1 --port 8010 --workers 1 --loop asyncio --http h11 --ws none --lifespan on --limit-concurrency 16 --backlog 32 --h11-max-incomplete-event-size 16384 --timeout-keep-alive 5 --timeout-graceful-shutdown 10 --no-access-log --no-proxy-headers
+Restart=on-failure
+RestartSec=5s
+TimeoutStopSec=15s
+KillSignal=SIGTERM
+UMask=0077
+StateDirectory=jv-supply-ipn
+StateDirectoryMode=0700
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/jv-supply-ipn
+PrivateTmp=true
+PrivateDevices=true
+NoNewPrivileges=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+CapabilityBoundingSet=
+AmbientCapabilities=
+TasksMax=64
+LimitNOFILE=1024
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,17 @@
+[Unit]
+Description=Consistent staging-only JV Supply IPN SQLite backup
+
+[Service]
+Type=oneshot
+User=jv-ipn
+Group=jv-ipn
+WorkingDirectory=/opt/jv-supply
+EnvironmentFile=/etc/jv-supply/ipn.env
+ExecStart=/opt/jv-supply/.venv/bin/python -m jv_supply.ipn_server backup --directory /var/lib/jv-supply-ipn/backups
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/jv-supply-ipn
+TimeoutStartSec=45s

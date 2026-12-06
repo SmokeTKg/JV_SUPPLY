@@ -1,0 +1,73 @@
+{
+  "sourceSnapshot": "6fcbfe0e02d44da3b29b0e3002eb52cb",
+  "products": [
+    {
+      "productId": "6ae449d6b8e6d18d3efebd05",
+      "name": "CHAT GPT PLUS 1 month - 24H warranty",
+      "description": "🔐 Private account — Can change Pass & 2FA.\n📂 Format: Email | Pass | 2FA\n✅ Indian Pay UPI account - Super strong\n🚀 Use Codex freely (customers verify phone number themselves).\n\n⚠️ IMPORTANT NOTES\n1. Do not use 9Router.\n2. Change 2FA immediately after purchase. Not changing it may lead to errors/account loss → Shop is not responsible.\n3. 2FA change process must be quick. Gmail OTP errors during the change → No warranty (see instruction video).\n\n🚨 Accounts are checked before sale, so if anyone logs in and complains about Gmail OTP, do not message, shop does not support Gmail OTP errors in 2FA change. You can consider changing or not, the shop only wants to cooperate with honest, responsible people.\n\n🎥 2FA CHANGE INSTRUCTIONS\nhttps://drive.google.com/drive/folders/1AoAEP4WAFFf09icIOs705ukVsXhzoH-r?usp=drive_link",
+      "emoji": "chatgpt",
+      "productType": "account",
+      "price": {
+        "amount": 5.72,
+        "currency": "USD",
+        "text": "$5.72"
+      },
+      "availability": {
+        "available": 33,
+        "sold": 724
+      },
+      "promotions": []
+    },
+    {
+      "productId": "6acf851b4525265292528336",
+      "name": "API Codex $100 7 days full warranty",
+      "description": "API Codex $100 - Products sourced from OpenAI - Token price is calculated according to the price at https://zendigikey.shop/pricing - Once any package is used up, that's it",
+      "emoji": "apigpt",
+      "productType": "account",
+      "price": {
+        "amount": 3.43,
+        "currency": "USD",
+        "text": "$3.43"
+      },
+      "availability": {
+        "available": 22,
+        "sold": 134
+      },
+      "promotions": []
+    },
+    {
+      "productId": "6ad980e50c1a1b0e66755283",
+      "name": "Gmail (New) - Login All",
+      "description": "GMAIL New COW - Login All devices\nFormat: Gmail | Pass | recovery email\n\nFIRST LOGIN WARRANTY 24H (verification phone, wrong password) is covered - once login is successful, the warranty ends\n- New Gmail requires using a proxy, separate machine IP to login, to avoid the situation where Google scans the verification phone after login\n- Large quantity of Gmail accounts available, but attention is needed on login method; if you do not know how to login to minimize verification, it is not recommended to buy (buy a few to test before buying in bulk)\n💎 Description:\n🇻🇳Description: Login faulty password - Verification phone - 24H Login Warranty - once login is successful, the warranty ends\nFormat: Gmail | Pass | recovery Gmail | 2FA (if any)\n- This Gmail requires using a proxy, separate machine IP to login, to avoid the situation where Google scans the verification phone after login\n- Large quantity of Gmail accounts available, but attention is needed on login method; if you do not know how to login to minimize verification, it is not recommended to buy (buy a few to test before buying in bulk)\n- Login GPM + our proxy currently login is seen as safe and healthy, everyone can refer https://www.smartproxy.vn/user/residential/product/",
+      "emoji": "gmail",
+      "productType": "account",
+      "price": {
+        "amount": 0.96,
+        "currency": "USD",
+        "text": "$0.96"
+      },
+      "availability": {
+        "available": 75,
+        "sold": 13341
+      },
+      "promotions": []
+    },
+    {
+      "productId": "6ae494d6d8eb770c7f27128d",
+      "name": "Json Kiro Power $200 per month - 3H warranty",
+      "description": "Json kiro power 10k credit can be used for all Claude models, customers who know how to use it should buy it! Super good stuff",
+      "emoji": "kiro",
+      "productType": "account",
+      "price": {
+        "amount": 22.85,
+        "currency": "USD",
+        "text": "$22.85"
+      },
+      "availability": {
+        "available": 12,
+        "sold": 1
+      },
+      "promotions": []
+    }
+  ]
+}

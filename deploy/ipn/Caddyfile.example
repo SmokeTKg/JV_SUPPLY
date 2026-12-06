@@ -1,0 +1,37 @@
+{
+	log default {
+		format filter {
+			wrap json
+			fields {
+				request delete
+			}
+		}
+	}
+	servers {
+		timeouts {
+			read_header 5s
+			read_body 3s
+			write 5s
+			idle 30s
+		}
+	}
+}
+
+# JV_IPN_DOMAIN debe definirse manualmente. Sin dominio no validar ni arrancar.
+{$JV_IPN_DOMAIN} {
+	@ipn path /payments/nowpayments/ipn
+	handle @ipn {
+		request_body {
+			max_size 65536
+		}
+		reverse_proxy 127.0.0.1:8010 {
+			transport http {
+				dial_timeout 1s
+				response_header_timeout 3s
+			}
+		}
+	}
+	handle {
+		respond "Not found" 404
+	}
+}
